@@ -1,0 +1,17 @@
+{
+  "paths": {
+    "psk_input": "X:\\Mesh_training\\Batchs",
+    "fbx_input": "X:\\Mesh_training\\Batchs",
+    "nr_input": "X:\\Mesh_training\\Batchs",
+    "glb_input": "C:\\Users\\pierr\\Downloads",
+    "output": "X:\\Mesh_training\\Batchs\\Output"
+  },
+  "skip_if_exists": true,
+  "validation_thresholds": {
+    "max_aspect_ratio": 30,
+    "min_edge_length": 0.001,
+    "min_face_count": 1,
+    "min_triangle_area": 1e-05,
+    "min_vertex_count": 3
+  }
+}
